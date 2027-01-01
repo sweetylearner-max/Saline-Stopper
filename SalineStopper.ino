@@ -7,12 +7,12 @@
 #define LIMIT_SWITCH 33     // bottom switch: NO -> 33, COM -> GND
 #define EMPTY_PIN    34     // saline empty signal (HIGH = empty)
 
-const bool USE_EMPTY_SIGNAL = false;  // detector connect chesaka true
-const long MAX_UP_STEPS = 1000;       // paiki entha varaku vellali
+const bool USE_EMPTY_SIGNAL = false;  
+const long MAX_UP_STEPS = 1000;       
 
 WebServer server(80);
 int motion = 0;             // 1 = down, -1 = up, 0 = stop
-long pos = 0;               // bottom nunchi steps
+long pos = 0;               
 unsigned long lastStep = 0, emptySince = 0;
 bool timing = false, handled = false;
 
